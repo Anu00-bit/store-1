@@ -1,0 +1,10 @@
+
+
+CREATE TABLE products (
+                           id BIGINT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+                           name VARCHAR(255) NOT NULL,
+                           price DECIMAL(10,2),
+                           category_id TINYINT,
+    CONSTRAINT fk_category
+                           FOREIGN KEY (category_id) REFERENCES categories(id) ON DELETE CASCADE
+);
